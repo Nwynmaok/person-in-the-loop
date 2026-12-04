@@ -40,6 +40,22 @@ by [scripts/generate-data.ts](scripts/generate-data.ts).
 | `visits_by_weekday` | optional plan | Members who visit on each weekday |
 | `belay_certifications` | none | Members at each belay certification level |
 
+This is what `members_by_plan` returns. The youth plan has four members, so it comes back
+hidden:
+
+```json
+{
+  "groups": [
+    { "label": "Monthly", "members": 24 },
+    { "label": "Annual", "members": 18 },
+    { "label": "Punch card", "members": 9 },
+    { "label": "Off-peak", "members": 5 },
+    { "label": "Youth", "members": null, "hidden": true }
+  ],
+  "note": "Groups smaller than 5 members are hidden."
+}
+```
+
 Run the tests (Node 22.12 or later):
 
 ```

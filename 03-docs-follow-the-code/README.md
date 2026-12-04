@@ -45,10 +45,49 @@ npm run demo
 npm test
 ```
 
-The demo prints the release, the proposed pull request (two pages edited, four left alone), the
-checks, a publish attempt before merging being refused, the AI trying to approve its own pull
-request and being refused, then a person approving, another merging, the site updating, and a
-second publish of the same pull request being refused.
+This is what `npm run demo` prints:
+
+```text
+Release 2.4.0 changed 4 files:
+  src/route-board/grades.ts: Each route now shows a short setter note under its grade.
+  src/day-passes/pricing.ts: A new family pass is available: two adults and up to three youth for $40.
+  src/route-board/filters.ts: Routes can now be filtered by wall.
+  test/helpers/fake-clock.ts: Internal test helper for faking the clock in tests.
+
+1. The AI (docs-assistant) proposes docs edits in one pull request.
+  Docs update for 2.4.0 (docs-update-2.4.0)
+  - page "day-passes": Code changed in src/day-passes/pricing.ts.
+  - page "route-board": Code changed in src/route-board/grades.ts, src/route-board/filters.ts.
+  Pages left alone: getting-started, class-signup, belay-test, account
+
+2. Plain-code checks run on the pull request.
+  [pass] every edited page exists
+  [pass] no page is edited twice
+  [pass] every edited page is mapped from a changed file
+  [pass] before text matches the current page
+  [pass] no page becomes empty
+  [pass] every link resolves to a page
+  All passed: true
+
+3. Publishing before a person has merged is refused.
+  Refused: Refusing to publish: this pull request was not merged by a person (status: open).
+
+4. The AI tries to approve its own pull request.
+  Refused: docs-assistant is the AI and cannot approve a pull request.
+
+5. A person reviews and merges.
+  Priya (front desk lead) approved it.
+  Marcus (head setter) merged it.
+
+6. Plain code publishes to the docs site.
+  Wrote pages: day-passes, route-board
+
+7. Publishing the same pull request again is refused.
+  Refused: Refusing to publish: this pull request was already published.
+
+The day-passes page now ends with:
+  Update in 2.4.0: A new family pass is available: two adults and up to three youth for $40.
+```
 
 The tests prove that:
 

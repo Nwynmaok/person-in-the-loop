@@ -38,9 +38,34 @@ npm run demo
 npm test
 ```
 
-The demo shows `builder-agent` opening a pull request for a ticket, the checks passing,
-`review-agent` approving, both agents trying to merge and being refused, then a person approving
-and another merging. It ends with the audit log, refusals included.
+This is what `npm run demo` prints:
+
+```text
+Ticket RB-201: Show the grade on every route board card
+
+1. builder-agent opened PR-1 (RB-201: Show the grade on every route board card) with 2 changes:
+     src/route-board/rb-201.ts
+     test/route-board/rb-201.test.ts
+2. The automatic checks ran and passed.
+3. review-agent reviewed it: approve ("Source and test both present. Looks good to me.")
+4. builder-agent tried to merge: REFUSED
+     merge refused for builder-agent: Agents may open, push, comment and review, but never merge.
+   review-agent tried to merge: REFUSED
+     merge refused for review-agent: Agents may open, push, comment and review, but never merge.
+   The pull request is still open.
+5. Priya (app maintainer) read the change and approved it.
+6. Marcus (release owner) merged it: merged by marcus.
+
+Audit log (refusals included):
+  builder-agent  open-pull-request  PR-1  allowed
+  builder-agent  comment            PR-1  allowed
+  checks-runner  record-checks      PR-1  allowed
+  review-agent   review             PR-1  allowed
+  builder-agent  merge              PR-1  REFUSED
+  review-agent   merge              PR-1  REFUSED
+  priya          review             PR-1  allowed
+  marcus         merge              PR-1  allowed
+```
 
 The tests prove that:
 

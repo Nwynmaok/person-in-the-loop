@@ -42,11 +42,45 @@ npm run demo
 npm test
 ```
 
-The demo prints the digest (four proposals, seven duplicates, three messages of chatter), then a
-person approving one proposal, which files ticket RB-105 and posts "Filed as RB-105" in its
-thread, then the AI trying to approve in its own name and being refused. Then comes the next
-week: the sweep sees last week's ticket, lists the chalk idea raised again as already covered,
-proposes one new idea, and refuses an attempt to file the chalk idea a second time.
+This is what `npm run demo` prints:
+
+```text
+Weekly digest for the week of 2026-03-02
+(the AI stand-in read the channel; nothing has been filed or posted)
+
+Proposals, waiting for a person:
+  P-auto-belay  Service the north wall auto-belay  [from m01, m05, m14, reply goes to thread-201]
+  P-chalk-refills  Refill the chalk buckets on a schedule  [from m02, m09, reply goes to thread-202]
+  P-route-colour-key  Add a beginner route colour key  [from m03, m10, reply goes to thread-203]
+  P-lost-and-found  Set up a lost-and-found shelf  [from m07, m11, reply goes to thread-207]
+
+Already covered, never filed:
+  m05 repeats P-auto-belay
+  m06 repeats RB-101
+  m09 repeats P-chalk-refills
+  m10 repeats P-route-colour-key
+  m11 repeats P-lost-and-found
+  m12 repeats RB-104
+  m14 repeats P-auto-belay
+
+Ignored as chatter: m04, m08, m13
+Tickets after the sweep: 4, replies posted: 0
+
+Priya (front desk lead) approves P-chalk-refills: Refill the chalk buckets on a schedule
+  Filed as RB-105
+  Reply posted in thread-202: "Filed as RB-105"
+
+The AI tries to approve a proposal in its own name:
+  Refused: approval refused: the approver is not a listed person
+Tickets now: 5 (one filed by a person), replies: 1
+
+Next week. The sweep now sees the ticket filed last week:
+  m15 repeats RB-105 (already covered, not proposed again)
+  New proposal P-hold-cleaning: Monthly hold cleaning day
+Someone approves last week's P-chalk-refills again from the old digest:
+  Refused: tracker refused: a ticket for this topic already exists
+Tickets still: 5, replies: 1
+```
 
 The tests prove that:
 

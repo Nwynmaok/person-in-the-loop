@@ -1,5 +1,7 @@
 # A person in the loop
 
+[![tests](https://github.com/Nwynmaok/person-in-the-loop/actions/workflows/tests.yml/badge.svg)](https://github.com/Nwynmaok/person-in-the-loop/actions/workflows/tests.yml)
+
 **AI does the work, and a person approves it.**
 
 These are four patterns from AI tools I've built at work. That work is internal, so each pattern

@@ -1,0 +1,41 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ matrix.pattern }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        pattern:
+          - 01-propose-then-approve
+          - 02-read-only-connector
+          - 03-docs-follow-the-code
+          - 04-agents-cannot-merge
+    defaults:
+      run:
+        working-directory: ${{ matrix.pattern }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: ${{ matrix.pattern }}/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - name: Run the demo
+        if: matrix.pattern != '02-read-only-connector'
+        run: npm run demo
+      - name: Build the server
+        if: matrix.pattern == '02-read-only-connector'
+        run: npm run build
