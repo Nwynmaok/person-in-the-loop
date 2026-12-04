@@ -1,0 +1,100 @@
+[
+  {
+    "id": "m01",
+    "threadId": "thread-201",
+    "author": "Priya (front desk lead)",
+    "postedAt": "2026-03-02T09:12:00",
+    "text": "The auto-belay on the north wall keeps sticking halfway down. Can someone look at it?"
+  },
+  {
+    "id": "m02",
+    "threadId": "thread-202",
+    "author": "Marcus (route setter)",
+    "postedAt": "2026-03-02T11:40:00",
+    "text": "We keep running out of chalk in the buckets by the cave before lunchtime. Could someone top them up on a schedule?"
+  },
+  {
+    "id": "m03",
+    "threadId": "thread-203",
+    "author": "Dana (floor staff)",
+    "postedAt": "2026-03-03T10:05:00",
+    "text": "New climbers can't tell which colour is which grade. A simple key near the entrance would help them a lot."
+  },
+  {
+    "id": "m04",
+    "threadId": "thread-204",
+    "author": "Tomas (route setter)",
+    "postedAt": "2026-03-03T14:30:00",
+    "text": "Thanks!"
+  },
+  {
+    "id": "m05",
+    "threadId": "thread-205",
+    "author": "Hana (floor staff)",
+    "postedAt": "2026-03-04T08:50:00",
+    "text": "The autobelay on the north side jammed again this morning. A child was stuck two metres up until I got there."
+  },
+  {
+    "id": "m06",
+    "threadId": "thread-206",
+    "author": "Priya (front desk lead)",
+    "postedAt": "2026-03-04T13:15:00",
+    "text": "Could we put a size chart by the rental shelf? People keep asking what size to try."
+  },
+  {
+    "id": "m07",
+    "threadId": "thread-207",
+    "author": "Dana (floor staff)",
+    "postedAt": "2026-03-05T09:20:00",
+    "text": "Someone left a jacket and a water bottle again. A lost and found shelf near the desk would stop things piling up."
+  },
+  {
+    "id": "m08",
+    "threadId": "thread-208",
+    "author": "Marcus (route setter)",
+    "postedAt": "2026-03-05T17:45:00",
+    "text": "See you Saturday!"
+  },
+  {
+    "id": "m09",
+    "threadId": "thread-209",
+    "author": "Hana (floor staff)",
+    "postedAt": "2026-03-06T12:10:00",
+    "text": "The chalk bucket by the cave is empty again. Can we set up regular refills?"
+  },
+  {
+    "id": "m10",
+    "threadId": "thread-210",
+    "author": "Tomas (route setter)",
+    "postedAt": "2026-03-06T16:25:00",
+    "text": "Could the beginner routes get a colour key on the wall? People ask me which colour is the easiest."
+  },
+  {
+    "id": "m11",
+    "threadId": "thread-211",
+    "author": "Priya (front desk lead)",
+    "postedAt": "2026-03-07T09:05:00",
+    "text": "Agree on the lost and found shelf. There is a spare one in the store room."
+  },
+  {
+    "id": "m12",
+    "threadId": "thread-212",
+    "author": "Dana (floor staff)",
+    "postedAt": "2026-03-07T15:40:00",
+    "text": "Idea: a second fountain by the cave. The one at the front is a long walk after a hard problem."
+  },
+  {
+    "id": "m13",
+    "threadId": "thread-213",
+    "author": "Marcus (route setter)",
+    "postedAt": "2026-03-08T10:00:00",
+    "text": "Thanks for sorting the new problems, Hana. They look great."
+  },
+  {
+    "id": "m14",
+    "threadId": "thread-214",
+    "author": "Hana (floor staff)",
+    "postedAt": "2026-03-08T11:30:00",
+    "text": "The auto belay is moving again for now, but the sticking will come back unless it gets serviced. Can we book that?"
+  }
+]

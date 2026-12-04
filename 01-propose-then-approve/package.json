@@ -1,0 +1,21 @@
+{
+  "name": "ridgeline-bouldering-propose-then-approve",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ideas from a chat channel become proposals; only a person's approval files a ticket.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx scripts/demo.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

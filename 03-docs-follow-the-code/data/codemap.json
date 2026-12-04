@@ -1,0 +1,8 @@
+{
+  "src/day-passes/pricing.ts": "day-passes",
+  "src/class-signup/booking.ts": "class-signup",
+  "src/route-board/grades.ts": "route-board",
+  "src/route-board/filters.ts": "route-board",
+  "src/belay-test/slots.ts": "belay-test",
+  "src/account/profile.ts": "account"
+}

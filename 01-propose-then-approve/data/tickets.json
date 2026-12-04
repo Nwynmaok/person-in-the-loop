@@ -1,0 +1,24 @@
+[
+  {
+    "key": "RB-101",
+    "title": "Add a shoe size chart to the rental counter",
+    "summary": "Print a size chart for the rental shelf so customers can pick a size without asking staff.",
+    "topicId": "shoe-size-chart"
+  },
+  {
+    "key": "RB-102",
+    "title": "Fix the loose bench in the cooldown area",
+    "summary": "The bench by the stretching mats wobbles and needs new bolts."
+  },
+  {
+    "key": "RB-103",
+    "title": "Send reminder emails for weekend classes",
+    "summary": "Email class attendees the day before their weekend class."
+  },
+  {
+    "key": "RB-104",
+    "title": "Put a second water fountain near the boulder cave",
+    "summary": "The only fountain is at the front of the gym. Add one closer to the cave.",
+    "topicId": "second-fountain"
+  }
+]

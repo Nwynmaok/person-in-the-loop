@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "getting-started",
+    "title": "Getting started",
+    "body": "Download the Ridgeline climber app and sign in with your gym email.\n\nFrom there you can buy a [day pass](/day-passes), join a [class](/class-signup), browse the [route board](/route-board), or book a [belay test](/belay-test)."
+  },
+  {
+    "slug": "day-passes",
+    "title": "Day passes",
+    "body": "A day pass lets you climb for a single visit. Buy one in the app before you arrive and show the code at the front desk.\n\nAdult day pass: $18. Youth day pass: $12. Passes expire at closing time on the day you buy them.\n\nNew here? Start with [getting started](/getting-started)."
+  },
+  {
+    "slug": "class-signup",
+    "title": "Class sign-up",
+    "body": "Open the Classes tab, pick a class and tap Sign up. You can cancel up to two hours before the class starts.\n\nBeginners should try Intro to Bouldering first. See [day passes](/day-passes) if you are not a member."
+  },
+  {
+    "slug": "route-board",
+    "title": "Route board",
+    "body": "The route board lists every route on the walls, with its grade and the date it was set.\n\nTap a route to log a send. Grades are shown as colour grades."
+  },
+  {
+    "slug": "belay-test",
+    "title": "Belay test booking",
+    "body": "You need a belay test before you can top-rope. Pick a time in the app and meet a staff member at the front desk.\n\nBring your own harness or [rent one with a day pass](/day-passes)."
+  },
+  {
+    "slug": "account",
+    "title": "Your account",
+    "body": "Change your email, update your payment card, or delete your account from the Profile tab.\n\nQuestions? Ask at the front desk or see [getting started](/getting-started)."
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "version": "2.4.0",
+  "changes": [
+    {
+      "file": "src/route-board/grades.ts",
+      "summary": "Each route now shows a short setter note under its grade."
+    },
+    {
+      "file": "src/day-passes/pricing.ts",
+      "summary": "A new family pass is available: two adults and up to three youth for $40."
+    },
+    {
+      "file": "src/route-board/filters.ts",
+      "summary": "Routes can now be filtered by wall."
+    },
+    {
+      "file": "test/helpers/fake-clock.ts",
+      "summary": "Internal test helper for faking the clock in tests."
+    }
+  ]
+}

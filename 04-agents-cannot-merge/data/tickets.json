@@ -1,0 +1,20 @@
+[
+  {
+    "key": "RB-201",
+    "title": "Show the grade on every route board card",
+    "summary": "Route board cards only show the colour; add the grade label so climbers can filter by difficulty.",
+    "area": "route-board"
+  },
+  {
+    "key": "RB-202",
+    "title": "Warn climbers when a class is full before they sign up",
+    "summary": "Class sign-up lets people tap through to a dead end; show a 'class is full' notice on the class card instead.",
+    "area": "class-signup"
+  },
+  {
+    "key": "RB-203",
+    "title": "Show the expiry time on a day pass",
+    "summary": "A day pass shows only the date; add the closing time so climbers know when it stops working.",
+    "area": "day-pass"
+  }
+]

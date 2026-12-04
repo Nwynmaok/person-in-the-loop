@@ -1,0 +1,6 @@
+{
+  "approvers": [
+    { "id": "priya", "name": "Priya", "role": "front desk lead" },
+    { "id": "jonas", "name": "Jonas", "role": "gym manager" }
+  ]
+}
